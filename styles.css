@@ -1,0 +1,63 @@
+
+body.index-page {
+ background: radial-gradient(rgb(233, 236, 191), rgb(33, 184, 243));
+}
+
+body.about-page {
+  background: radial-gradient(rgb(79, 191, 243), rgb(148, 33, 243));
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+a:link {
+  color: blue;
+  text-decoration: none;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:hover {
+  color: green;
+  text-decoration: underline;
+}
+
+
+
+
+/* Example Code from To Do List project on FreeCodeCamp
+.sub-item {
+  background: #7edbc2;
+  padding: 20px;
+  margin: 5px;
+  list-style: inside square;
+}
+
+.sub-item-link {
+  text-decoration: none;
+}
+
+a:link {
+  color: blue;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:hover {
+  color: green;
+}
+
+a:active {
+  color: orange;
+}
+
+a:focus {
+  border: 2px solid red ;
+}
+
+*/
